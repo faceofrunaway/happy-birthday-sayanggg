@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Jin Ho</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(#050816, #0c1445);
+    color:white;
+    overflow-x:hidden;
+    text-align:center;
+}
+
+/* Center layout */
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+/* Envelope */
+#envelope{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.envelope-box{
+    width:260px;
+    height:160px;
+    background:#1f2937;
+    border-radius:12px;
+    position:relative;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.envelope-box:hover{
+    transform:scale(1.05);
+}
+
+.envelope-box p{
+    position:absolute;
+    width:100%;
+    bottom:20px;
+    text-align:center;
+    font-family: 'Dancing Script', cursive;
+    font-size:20px;
+}
+
+.flap{
+    position:absolute;
+    top:-80px;
+    left:0;
+    width:0;
+    height:0;
+    border-left:130px solid transparent;
+    border-right:130px solid transparent;
+    border-bottom:80px solid #374151;
+    transition:.6s;
+}
+
+.open .flap{
+    transform:rotateX(180deg);
+}
+
+/* Typewriter */
+.typewriter{
+    font-family: 'Dancing Script', cursive;
+    font-size:28px;
+    border-right:2px solid white;
+    white-space:nowrap;
+    overflow:hidden;
+    width:0;
+    animation:typing 4s steps(40,end) forwards, blink .8s infinite;
+}
+@keyframes typing{
+    to{width:100%}
+}
+@keyframes blink{
+    50%{border-color:transparent}
+}
+
+/* Letter - English handwritten style */
+.letter{
+    margin-top:40px;
+    line-height:1.9;
+    font-size:20px;
+    font-family: 'Patrick Hand', cursive;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+    background: rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:30px 40px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    transform: rotate(-1deg);
+    opacity:0;
+    animation:fadeIn 2s ease forwards;
+    animation-delay:0.5s;
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+/* Timeline */
+.timeline{
+    margin-top:30px;
+    opacity:0;
+    transition:1s;
+    font-family: 'Dancing Script', cursive;
+    font-size:20px;
+}
+
+/* Buttons */
+button{
+    margin-top:30px;
+    padding:12px 24px;
+    border:none;
+    border-radius:25px;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    backdrop-filter: blur(8px);
+    font-family: 'Dancing Script', cursive;
+}
+button:hover{
+    background:rgba(255,255,255,0.3);
+}
+
+/* Hidden letter - Korean stays original font */
+.hidden{
+    display:none;
+    margin-top:40px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Animations */
+@keyframes fadeIn{
+    to{opacity:1}
+}
+
+/* Snow */
+.snow{
+    position:fixed;
+    top:-10px;
+    color:white;
+    user-select:none;
+    pointer-events:none;
+    animation:fall linear infinite;
+}
+@keyframes fall{
+    to{ transform:translateY(110vh); }
+}
+
+/* Shooting stars */
+.star{
+    position:fixed;
+    width:2px;
+    height:2px;
+    background:white;
+    box-shadow:0 0 10px white;
+    animation:shoot 4s linear infinite;
+}
+@keyframes shoot{
+    0%{
+        transform:translate(0,0);
+        opacity:1;
+    }
+    100%{
+        transform:translate(-800px,400px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="bgm" loop preload="auto">
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8c8a73467.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<!-- ENVELOPE -->
+<div id="envelope">
+    <div class="envelope-box" id="envBox">
+        <div class="flap"></div>
+        <p>Open the letter</p>
+    </div>
+</div>
+
+<!-- CONTENT (hidden first) -->
+<div id="content" style="display:none;">
+
+<div class="typewriter">
+It's all started from February 8th,
+</div>
+
+<div class="letter">
+
+<p>Jin Ho Oppa,</p>
+
+<p>Happy birthday.</p>
+
+<p>
+It still feels funny how something so simple,<br>
+a random open chat,<br>
+a random hello,<br>
+became one of the warmest parts of my days.
+</p>
+
+<p>
+From our very first call,<br>
+somewhere between the laughter,<br>
+the long conversations,<br>
+and the hours that passed without us noticing,<br>
+I think a quiet connection began.
+</p>
+
+<p>
+In such a short time,<br>
+you’ve shown me something rare.<br>
+Strength without hardness.<br>
+Kindness without expectation.<br>
+Care that feels sincere and steady.
+</p>
+
+<p>
+I know life hasn’t been gentle to you.<br>
+Yet somehow,<br>
+you still choose to be gentle to others.<br>
+And that is something I deeply admire.
+</p>
+
+<p>
+Even when your world feels heavy,<br>
+you still worry about mine.<br>
+Even when you're tired,<br>
+you still show up.
+</p>
+
+<p>
+Thank you for being someone<br>
+who protects, listens,<br>
+and never makes me feel small.
+</p>
+
+<p>
+I hope this year brings you<br>
+peace that stays,<br>
+strength that grows,<br>
+and happiness that feels quiet but real.
+</p>
+
+<p>
+And I’m really glad<br>
+February 8 happened.
+</p>
+
+<p>— Yas</p>
+
+</div>
+
+<!-- Play Music & Timeline Button -->
+<button id="playBtn">🎵 Play Music & Show Timeline</button>
+
+<div class="timeline" id="timeline">
+<p>
+✨ February 8 — The day I blurted out the word "pegging".<br>
+✨ The days after — Conversations that felt easy.<br>
+✨ Somewhere along the way — Smiling at my phone.<br>
+✨ And now — Still happy I met you.
+</p>
+</div>
+
+<br>
+
+<button onclick="showHidden()">Click if you're smiling</button>
+
+<div class="hidden" id="hiddenLetter">
+
+<p>그리고…</p>
+
+<p>
+네가 내 삶에 들어온 건 우연이었지만,<br>
+지금은 더 이상 우연처럼 느껴지지 않아.
+</p>
+
+<p>
+힘든 날들 속에서도<br>
+따뜻함을 잃지 않은 너를 정말 존경해.
+</p>
+
+<p>
+오늘은 네가 존재하는 것만으로도<br>
+충분히 특별한 날이야.
+</p>
+
+<p>
+생일 축하해, 진호야.
+</p>
+
+</div>
+
+</div>
+</div>
+
+<script>
+const bgm = document.getElementById("bgm");
+const envelope = document.getElementById("envelope");
+const envBox = document.getElementById("envBox");
+const playBtn = document.getElementById("playBtn");
+
+// envelope click just opens the letter
+envelope.addEventListener("click", ()=>{
+    envBox.classList.add("open");
+    setTimeout(()=>{
+        envelope.style.display="none";
+        document.getElementById("content").style.display="block";
+        document.querySelector('.letter').style.opacity = "1";
+    },700);
+});
+
+// Play Music & Timeline button
+playBtn.addEventListener("click", ()=>{
+    bgm.volume = 0.5;
+    bgm.play().catch(err=>{
+        alert("Music playback blocked! Make sure the tab is active and unmuted.");
+    });
+    document.getElementById("timeline").style.opacity="1";
+    playBtn.style.display="none"; // hide button after click
+});
+
+// show hidden Korean letter
+function showHidden(){
+    document.getElementById("hiddenLetter").style.display="block";
+}
+
+/* Snow */
+for(let i=0;i<40;i++){
+    let snow=document.createElement("div");
+    snow.innerHTML="❄";
+    snow.className="snow";
+    snow.style.left=Math.random()*100+"vw";
+    snow.style.animationDuration=(5+Math.random()*10)+"s";
+    snow.style.fontSize=(10+Math.random()*20)+"px";
+    document.body.appendChild(snow);
+}
+
+/* Shooting stars */
+for(let i=0;i<6;i++){
+    let star=document.createElement("div");
+    star.className="star";
+    star.style.top=Math.random()*50+"vh";
+    star.style.left=Math.random()*100+"vw";
+    star.style.animationDelay=(Math.random()*5)+"s";
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
